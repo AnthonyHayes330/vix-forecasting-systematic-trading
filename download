@@ -1,0 +1,8 @@
+using Pkg
+Pkg.activate(".")
+Pkg.add([
+    "DataFrames", "Flux", "NNlib", "Plots", "StatsPlots",
+    "StatsBase", "YFinance"
+])
+Pkg.precompile()
+println("Julia environment ready.")
